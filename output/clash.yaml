@@ -7,54 +7,12 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-30T15:42:49.374260+00:00'
+generated-at: '2026-12-30T21:45:45.010490+00:00'
 proxies:
 - type: vless
-  name: HKG-HK-10
-  server: 104.17.165.106
+  name: S5公益优选 | 印加坡县 | SG | 188.166.231.184:443
+  server: 188.166.231.184
   port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK-19
-  server: 104.17.112.83
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK-20
-  server: 104.17.190.165
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.202:8443
-  server: 8.35.211.202
-  port: 8443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
   client-fingerprint: randomized
@@ -80,22 +38,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 印加坡县 | SG | 188.166.231.184:443
-  server: 188.166.231.184
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK-12
-  server: 104.17.220.36
+  name: HKG-HK-10
+  server: 104.17.165.106
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -110,20 +54,6 @@ proxies:
 - type: vless
   name: S5公益优选 | 港岛茶记 | HK | 45.149.186.133:443
   server: 45.149.186.133
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 小日本儿 | JP | 35.78.243.103:443
-  server: 35.78.243.103
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -164,22 +94,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 优选IP4 | HK | 02
-  server: 104.17.123.90
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 小日本儿 | JP | 45.76.208.253:443
-  server: 45.76.208.253
+  name: S5公益优选 | 小日本儿 | JP | 35.78.243.103:443
+  server: 35.78.243.103
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -206,6 +122,20 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: S5公益优选 | 小日本儿 | JP | 45.76.208.253:443
+  server: 45.76.208.253
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: S5公益优选 | 小日本儿 | JP | 167.179.90.164:443
   server: 167.179.90.164
   port: 443
@@ -220,8 +150,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 小日本儿 | JP | 13.193.78.117:443
-  server: 13.193.78.117
+  name: HKG-HK-20
+  server: 104.17.190.165
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -262,6 +192,48 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: 天诚优选1 | 小日本儿 | JP | 13.193.78.117:443
+  server: 13.193.78.117
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.202:8443
+  server: 8.35.211.202
+  port: 8443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: HKG-HK-19
+  server: 104.17.112.83
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: S5公益优选 | 印加坡县 | SG | 104.64.192.116:443
   server: 104.64.192.116
   port: 443
@@ -290,8 +262,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-15
-  server: 104.19.55.104
+  name: 优选IP4 | HK | 02
+  server: 104.17.123.90
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -304,8 +276,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-29
-  server: 104.17.104.109
+  name: HKG-HK-12
+  server: 104.17.220.36
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -360,22 +332,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-24
-  server: 104.19.147.170
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK-9
-  server: 104.17.209.196
+  name: HKG-HK-29
+  server: 104.17.104.109
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -402,50 +360,22 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: HKG-HK-15
+  server: 104.19.55.104
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: S5公益优选 | 港岛茶记 | HK | 68.64.178.42:443
   server: 68.64.178.42
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.144:443
-  server: 8.35.211.144
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK
-  server: 104.18.44.53
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK-8
-  server: 104.17.116.41
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -472,8 +402,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 优选IP4 | HK | 04
-  server: 104.19.149.197
+  name: HKG-HK-24
+  server: 104.19.147.170
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -500,34 +430,6 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-4
-  server: 104.17.155.37
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK-23
-  server: 104.18.33.223
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: SIN-SG
   server: 149.118.55.215
   port: 2053
@@ -542,8 +444,22 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-27
-  server: 104.19.41.249
+  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.144:443
+  server: 8.35.211.144
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: HKG-HK-9
+  server: 104.17.209.196
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -570,8 +486,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 优选IP4 | HK | 05
-  server: 104.19.50.174
+  name: HKG-HK
+  server: 104.18.44.53
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -584,8 +500,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-7
-  server: 104.17.20.177
+  name: 优选IP4 | HK | 04
+  server: 104.19.149.197
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -612,8 +528,22 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-13
-  server: 104.19.33.37
+  name: HKG-HK-8
+  server: 104.17.116.41
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: HKG-HK-4
+  server: 104.17.155.37
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -640,8 +570,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 优选IP4 | HK | 03
-  server: 104.19.32.173
+  name: HKG-HK-23
+  server: 104.18.33.223
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -656,6 +586,34 @@ proxies:
 - type: vless
   name: S5公益优选 | 港岛茶记 | HK | 23.156.153.40:443
   server: 23.156.153.40
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: HKG-HK-27
+  server: 104.19.41.249
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 优选IP4 | HK | 05
+  server: 104.19.50.174
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -710,6 +668,20 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: HKG-HK-7
+  server: 104.17.20.177
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: 天诚优选1 | 印加坡县 | SG | 47.82.151.14:443
   server: 47.82.151.14
   port: 443
@@ -724,8 +696,36 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: HKG-HK-13
+  server: 104.19.33.37
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: 天诚优选1 | 小日本儿 | JP | 175.41.232.194:443
   server: 175.41.232.194
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 优选IP4 | HK | 03
+  server: 104.19.32.173
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -906,34 +906,6 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.186:443
-  server: 8.35.211.186
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 小日本儿 | JP | 18.180.25.22:443
-  server: 18.180.25.22
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: S5公益优选 | 印加坡县 | SG | 194.233.67.84:443
   server: 194.233.67.84
   port: 443
@@ -948,8 +920,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-3
-  server: 104.16.241.242
+  name: S5公益优选 | 小日本儿 | JP | 18.180.25.22:443
+  server: 18.180.25.22
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -990,36 +962,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-17
-  server: 104.16.146.146
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK-11
-  server: 104.19.150.2
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 天诚优选1 | 小日本儿 | JP | 178.239.117.224:443
-  server: 178.239.117.224
+  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.186:443
+  server: 8.35.211.186
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1046,6 +990,20 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: 天诚优选1 | 小日本儿 | JP | 178.239.117.224:443
+  server: 178.239.117.224
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: 天诚优选1 | 港岛茶记 | HK | 103.118.199.252:443
   server: 103.118.199.252
   port: 443
@@ -1060,8 +1018,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.233:443
-  server: 8.35.211.233
+  name: 天诚优选1 | 小日本儿 | JP | 69.8.130.75:443
+  server: 69.8.130.75
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1074,8 +1032,36 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 小日本儿 | JP | 69.8.130.75:443
-  server: 69.8.130.75
+  name: HKG-HK-17
+  server: 104.16.146.146
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 天诚优选1 | 港岛茶记 | HK | 45.221.115.20:443
+  server: 45.221.115.20
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 天诚优选1 | 港岛茶记 | HK | 61.15.60.54:443
+  server: 61.15.60.54
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1116,22 +1102,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 港岛茶记 | HK | 45.221.115.20:443
-  server: 45.221.115.20
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 天诚优选1 | 港岛茶记 | HK | 61.15.60.54:443
-  server: 61.15.60.54
+  name: HKG-HK-3
+  server: 104.16.241.242
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1186,8 +1158,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 印加坡县 | SG | 159.65.1.74:443
-  server: 159.65.1.74
+  name: HKG-HK-11
+  server: 104.19.150.2
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1200,8 +1172,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-22
-  server: 104.17.51.88
+  name: S5公益优选 | 印加坡县 | SG | 159.65.1.74:443
+  server: 159.65.1.74
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1228,8 +1200,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-2
-  server: 104.19.34.60
+  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.233:443
+  server: 8.35.211.233
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1256,36 +1228,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-21
-  server: 104.17.215.167
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: 天诚优选1 | 印加坡县 | SG | 56.10.99.188:443
   server: 56.10.99.188
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK-26
-  server: 104.19.44.176
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1326,20 +1270,6 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.199:443
-  server: 8.35.211.199
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: S5公益优选 | 印加坡县 | SG | 128.1.186.180:443
   server: 128.1.186.180
   port: 443
@@ -1354,8 +1284,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 小日本儿 | JP | 35.78.169.69:443
-  server: 35.78.169.69
+  name: S5公益优选 | 港岛茶记 | HK | 149.104.24.132:443
+  server: 149.104.24.132
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1368,8 +1298,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 港岛茶记 | HK | 149.104.24.132:443
-  server: 149.104.24.132
+  name: S5公益优选 | 小日本儿 | JP | 35.78.169.69:443
+  server: 35.78.169.69
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1410,8 +1340,22 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-5
-  server: 104.17.219.29
+  name: HKG-HK-2
+  server: 104.19.34.60
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: HKG-HK-21
+  server: 104.17.215.167
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1438,48 +1382,6 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-30
-  server: 104.17.105.36
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.76:8443
-  server: 8.35.211.76
-  port: 8443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: HKG-HK-6
-  server: 172.64.152.37
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: 天诚优选1 | 港岛茶记 | HK | 43.254.164.45:8443
   server: 43.254.164.45
   port: 8443
@@ -1494,8 +1396,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.71:443
-  server: 8.35.211.71
+  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.199:443
+  server: 8.35.211.199
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1510,6 +1412,20 @@ proxies:
 - type: vless
   name: S5公益优选 | 印加坡县 | SG | 128.1.186.61:443
   server: 128.1.186.61
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: HKG-HK-22
+  server: 104.17.51.88
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1564,8 +1480,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-28
-  server: 104.16.152.113
+  name: S5公益优选 | 小日本儿 | JP | 198.13.53.115:443
+  server: 198.13.53.115
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1578,8 +1494,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 小日本儿 | JP | 198.13.53.115:443
-  server: 198.13.53.115
+  name: HKG-HK-26
+  server: 104.19.44.176
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1606,8 +1522,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: HKG-HK-16
-  server: 104.17.211.97
+  name: S5公益优选 | 印加坡县 | SG | 128.1.186.60:443
+  server: 128.1.186.60
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1620,8 +1536,36 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 印加坡县 | SG | 128.1.186.60:443
-  server: 128.1.186.60
+  name: HKG-HK-30
+  server: 104.17.105.36
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.76:8443
+  server: 8.35.211.76
+  port: 8443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 天诚优选1 | 印加坡县 | SG | 8.35.211.71:443
+  server: 8.35.211.71
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1648,8 +1592,92 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: HKG-HK-5
+  server: 104.17.219.29
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: HKG-HK-6
+  server: 172.64.152.37
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: S5公益优选 | 印加坡县 | SG | 159.223.88.166:443
+  server: 159.223.88.166
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: HKG-HK-16
+  server: 104.17.211.97
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: HKG-HK-28
+  server: 104.16.152.113
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: HKG-HK-25
   server: 104.19.36.59
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: S5公益优选 | 港岛茶记 | HK | 149.104.29.188:443
+  server: 149.104.29.188
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1678,48 +1706,6 @@ proxies:
 - type: vless
   name: HKG-HK-18
   server: 104.16.244.88
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 印加坡县 | SG | 159.223.88.166:443
-  server: 159.223.88.166
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 优选IP4 | HK | 01
-  server: 104.17.161.49
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 港岛茶记 | HK | 149.104.29.188:443
-  server: 149.104.29.188
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1774,50 +1760,22 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: 优选IP4 | HK | 01
+  server: 104.17.161.49
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: 优选IP4 | US | 04
   server: 104.16.137.139
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 天诚优选1 | 战争贩子 | US | 104.224.133.136:443
-  server: 104.224.133.136
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 优选IP4 | US | 02
-  server: 104.19.178.62
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: Gslege优选 | us 【美国】 US | 104.16.0.7
-  server: 104.16.0.7
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1844,8 +1802,36 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: Gslege优选 | us 【美国】 US | 104.18.0.1
-  server: 104.18.0.1
+  name: 天诚优选1 | 战争贩子 | US | 104.224.133.136:443
+  server: 104.224.133.136
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: Gslege优选 | us 【美国】 US | 104.16.0.7
+  server: 104.16.0.7
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 优选IP4 | US | 02
+  server: 104.19.178.62
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1886,8 +1872,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 战争贩子 | US | 66.51.146.14:443
-  server: 66.51.146.14
+  name: Gslege优选 | us 【美国】 US | 104.18.0.1
+  server: 104.18.0.1
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1902,6 +1888,62 @@ proxies:
 - type: vless
   name: SJC-US
   server: 47.75.104.254
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 天诚优选1 | 战争贩子 | US | 66.51.146.14:443
+  server: 66.51.146.14
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: S5公益优选 | 战争贩子 | US | 107.175.79.48:2053
+  server: 107.175.79.48
+  port: 2053
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: S5公益优选 | 战争贩子 | US | 107.189.2.206:8443
+  server: 107.189.2.206
+  port: 8443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: US-172.66.140.100:443
+  server: 172.66.140.100
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -1942,64 +1984,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 战争贩子 | US | 107.175.79.48:2053
-  server: 107.175.79.48
-  port: 2053
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: Gslege优选 | us 【美国】 US | 104.17.0.6
   server: 104.17.0.6
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: US-172.66.140.100:443
-  server: 172.66.140.100
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 战争贩子 | US | 107.189.2.206:8443
-  server: 107.189.2.206
-  port: 8443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: US-172.67.173.17:443
-  server: 172.67.173.17
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2026,8 +2012,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: US-172.64.66.87:443
-  server: 172.64.66.87
+  name: S5公益优选 | 战争贩子 | US | 141.98.41.45:443
+  server: 141.98.41.45
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2040,8 +2026,22 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 战争贩子 | US | 141.98.41.45:443
-  server: 141.98.41.45
+  name: US-172.67.173.17:443
+  server: 172.67.173.17
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: US-172.64.66.87:443
+  server: 172.64.66.87
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2082,6 +2082,20 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: S5公益优选 | 战争贩子 | US | 108.165.189.78:443
+  server: 108.165.189.78
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: Gslege优选 | us 【美国】 US | 104.16.0.9
   server: 104.16.0.9
   port: 443
@@ -2110,64 +2124,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: Gslege优选 | us 【美国】 US | 104.17.0.5
-  server: 104.17.0.5
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 战争贩子 | US | 108.165.189.78:443
-  server: 108.165.189.78
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 天诚优选1 | 战争贩子 | US | 104.194.80.135:443
-  server: 104.194.80.135
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: S5公益优选 | 战争贩子 | US | 134.122.0.192:443
   server: 134.122.0.192
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: Gslege优选 | us 【美国】 US | 104.19.0.3
-  server: 104.19.0.3
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2194,8 +2152,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: US-172.64.147.195:443
-  server: 172.64.147.195
+  name: 天诚优选1 | 战争贩子 | US | 104.194.80.135:443
+  server: 104.194.80.135
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2208,8 +2166,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: Gslege优选 | us 【美国】 US | 104.19.0.7
-  server: 104.19.0.7
+  name: Gslege优选 | us 【美国】 US | 104.17.0.5
+  server: 104.17.0.5
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2222,8 +2180,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: Gslege优选 | us 【美国】 US | 104.19.0.2
-  server: 104.19.0.2
+  name: Gslege优选 | us 【美国】 US | 104.19.0.3
+  server: 104.19.0.3
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2250,9 +2208,79 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: US-172.64.147.195:443
+  server: 172.64.147.195
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: Gslege优选 | us 【美国】 US | 104.19.0.2
+  server: 104.19.0.2
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: S5公益优选 | 战争贩子 | US | 129.80.111.1:8443
+  server: 129.80.111.1
+  port: 8443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: Gslege优选 | us 【美国】 US | 104.19.0.7
+  server: 104.19.0.7
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: S5公益优选 | 战争贩子 | US | 108.61.217.45:8443
   server: 108.61.217.45
   port: 8443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 天诚优选1 | 战争贩子 | US | 38.207.170.84:443
+  server: 38.207.170.84
+  port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
   client-fingerprint: randomized
@@ -2292,8 +2320,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 战争贩子 | US | 38.207.170.84:443
-  server: 38.207.170.84
+  name: S5公益优选 | 战争贩子 | US | 107.175.209.186:443
+  server: 107.175.209.186
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2306,22 +2334,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 战争贩子 | US | 129.80.111.1:8443
-  server: 129.80.111.1
-  port: 8443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: Gslege优选 | us 【美国】 US | 104.16.0.1
-  server: 104.16.0.1
+  name: S5公益优选 | 战争贩子 | US | 117.55.227.223:443
+  server: 117.55.227.223
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2362,8 +2376,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 优选IP4 | US | 01
-  server: 104.16.104.138
+  name: Gslege优选 | us 【美国】 US | 104.16.0.1
+  server: 104.16.0.1
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2376,8 +2390,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 战争贩子 | US | 107.175.209.186:443
-  server: 107.175.209.186
+  name: 优选IP4 | US | 01
+  server: 104.16.104.138
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2404,50 +2418,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 战争贩子 | US | 117.55.227.223:443
-  server: 117.55.227.223
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: 天诚优选1 | 战争贩子 | US | 131.143.251.154:443
   server: 131.143.251.154
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 战争贩子 | US | 136.0.39.41:443
-  server: 136.0.39.41
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 战争贩子 | US | 141.98.41.54:443
-  server: 141.98.41.54
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2488,22 +2460,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: Gslege优选 | us 【美国】 US | 104.17.0.9
-  server: 104.17.0.9
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: S5公益优选 | 战争贩子 | US | 136.0.39.100:443
-  server: 136.0.39.100
+  name: S5公益优选 | 战争贩子 | US | 136.0.39.41:443
+  server: 136.0.39.41
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2530,8 +2488,22 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: Gslege优选 | us 【美国】 US | 104.18.0.9
-  server: 104.18.0.9
+  name: S5公益优选 | 战争贩子 | US | 141.98.41.54:443
+  server: 141.98.41.54
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: S5公益优选 | 战争贩子 | US | 136.0.39.100:443
+  server: 136.0.39.100
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2546,6 +2518,34 @@ proxies:
 - type: vless
   name: US-172.66.131.111:443
   server: 172.66.131.111
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: Gslege优选 | us 【美国】 US | 104.17.0.9
+  server: 104.17.0.9
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: Gslege优选 | us 【美国】 US | 104.18.0.9
+  server: 104.18.0.9
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2600,20 +2600,6 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: US-104.17.222.94:443
-  server: 104.17.222.94
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: Gslege优选 | us 【美国】 US | 104.19.0.8
   server: 104.19.0.8
   port: 443
@@ -2628,8 +2614,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 优选IP4 | US | 05
-  server: 104.16.206.156
+  name: US-104.17.222.94:443
+  server: 104.17.222.94
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2645,6 +2631,20 @@ proxies:
   name: S5公益优选 | 战争贩子 | US | 129.158.198.241:2053
   server: 129.158.198.241
   port: 2053
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 优选IP4 | US | 05
+  server: 104.16.206.156
+  port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
   client-fingerprint: randomized
@@ -2712,20 +2712,6 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 优选IP4 | DE | 04
-  server: 104.20.59.159
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: 天诚优选1 | 泡菜欧巴 | KR | 193.123.253.209:443
   server: 193.123.253.209
   port: 443
@@ -2742,6 +2728,20 @@ proxies:
 - type: vless
   name: 天诚优选1 | 元首复活 | DE | 2.26.114.96:443
   server: 2.26.114.96
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: 优选IP4 | DE | 04
+  server: 104.20.59.159
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2852,9 +2852,9 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 HK版 | 12-30 21:35 | BestCF.pages.dev
-  server: 162.159.198.1
-  port: 443
+  name: 天诚优选1 | 元首复活 | DE | 152.234.224.159:2087
+  server: 152.234.224.159
+  port: 2087
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
   client-fingerprint: randomized
@@ -2880,20 +2880,6 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 元首复活 | DE | 152.234.224.159:2087
-  server: 152.234.224.159
-  port: 2087
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: KR-158.247.253.111:2087
   server: 158.247.253.111
   port: 2087
@@ -2908,8 +2894,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 分享免费优选网 BestCF.pages.dev
-  server: 162.159.197.1
+  name: 天诚优选1 HK版 | 12-30 21:35 | BestCF.pages.dev
+  server: 162.159.198.1
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -2924,34 +2910,6 @@ proxies:
 - type: vless
   name: S5公益优选 | 宝岛正妹 | TW | 188.253.6.249:443
   server: 188.253.6.249
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 优选IP4 | DE | 03
-  server: 104.20.61.43
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 优选IP4 | DE | 01
-  server: 104.20.55.120
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -3020,6 +2978,20 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: 天诚优选1 | 分享免费优选网 BestCF.pages.dev
+  server: 162.159.197.1
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: 洛璃优选 | 韩国 KR | 140.245.70.145:443
   server: 140.245.70.145
   port: 443
@@ -3076,6 +3048,20 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: 优选IP4 | DE | 03
+  server: 104.20.61.43
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443
   server: ctcc.cloudflare.seeck.cn
   port: 443
@@ -3118,6 +3104,20 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: 天诚优选1 | 泡菜欧巴 | KR | 123.111.169.70:2083
+  server: 123.111.169.70
+  port: 2083
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: 天诚优选1 | 宝岛正妹 | TW | 85.237.207.141:443
   server: 85.237.207.141
   port: 443
@@ -3132,9 +3132,9 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 泡菜欧巴 | KR | 123.111.169.70:2083
-  server: 123.111.169.70
-  port: 2083
+  name: 优选IP4 | DE | 01
+  server: 104.20.55.120
+  port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
   client-fingerprint: randomized
@@ -3177,20 +3177,6 @@ proxies:
   name: 天诚优选1 | 泡菜欧巴 | KR | 175.203.180.125:12118
   server: 175.203.180.125
   port: 12118
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: 优选IP4 | DE | 05
-  server: 104.20.51.23
-  port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
   client-fingerprint: randomized
@@ -3258,20 +3244,6 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 优选IP4 | DE | 02
-  server: 104.20.48.252
-  port: 443
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
   name: S5公益优选 | 宝岛正妹 | TW | 83.147.14.62:8443
   server: 83.147.14.62
   port: 8443
@@ -3286,8 +3258,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 宝岛正妹 | TW | 69.8.139.116:443
-  server: 69.8.139.116
+  name: 优选IP4 | DE | 05
+  server: 104.20.51.23
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -3314,8 +3286,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 元首复活 | DE | 143.20.160.43:443
-  server: 143.20.160.43
+  name: 天诚优选1 | 宝岛正妹 | TW | 69.8.139.116:443
+  server: 69.8.139.116
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -3328,8 +3300,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: CA-162.159.138.32:443
-  server: 162.159.138.32
+  name: 天诚优选1 | 元首复活 | DE | 143.20.160.43:443
+  server: 143.20.160.43
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -3356,8 +3328,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 宝岛正妹 | TW | 151.242.188.187:443
-  server: 151.242.188.187
+  name: 优选IP4 | DE | 02
+  server: 104.20.48.252
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -3384,8 +3356,36 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
+  name: 天诚优选1 | 宝岛正妹 | TW | 151.242.188.187:443
+  server: 151.242.188.187
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
   name: 天诚优选1 | 泡菜欧巴 | KR | 152.70.250.254:443
   server: 152.70.250.254
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
+- type: vless
+  name: CA-162.159.138.32:443
+  server: 162.159.138.32
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -3524,8 +3524,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: S5公益优选 | 泡菜欧巴 | KR | 158.247.210.172:443
-  server: 158.247.210.172
+  name: 天诚优选1 | 泡菜欧巴 | KR | 158.179.175.177:443
+  server: 158.179.175.177
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -3538,8 +3538,8 @@ proxies:
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
 - type: vless
-  name: 天诚优选1 | 泡菜欧巴 | KR | 158.179.175.177:443
-  server: 158.179.175.177
+  name: S5公益优选 | 泡菜欧巴 | KR | 158.247.210.172:443
+  server: 158.247.210.172
   port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
@@ -3597,20 +3597,6 @@ proxies:
   name: 洛璃优选 | 韩国 KR | 123.111.169.70:2096
   server: 123.111.169.70
   port: 2096
-  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
-  tls: true
-  client-fingerprint: randomized
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: abcde.abcde.nyc.mn
-    path: /?ed=2048
-  servername: abcde.abcde.nyc.mn
-- type: vless
-  name: CA-162.159.150.115:443
-  server: 162.159.150.115
-  port: 443
   uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
   tls: true
   client-fingerprint: randomized
@@ -3705,62 +3691,76 @@ proxies:
       Host: abcde.abcde.nyc.mn
     path: /?ed=2048
   servername: abcde.abcde.nyc.mn
+- type: vless
+  name: CA-162.159.150.115:443
+  server: 162.159.150.115
+  port: 443
+  uuid: b88a886d-d705-4aeb-8902-ccbd5e4d7e47
+  tls: true
+  client-fingerprint: randomized
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: abcde.abcde.nyc.mn
+    path: /?ed=2048
+  servername: abcde.abcde.nyc.mn
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - HKG-HK-10
-  - HKG-HK-19
-  - HKG-HK-20
-  - 天诚优选1 | 印加坡县 | SG | 8.35.211.202:8443
-  - S5公益优选 | 小日本儿 | JP | 167.179.95.9:443
   - S5公益优选 | 印加坡县 | SG | 188.166.231.184:443
-  - HKG-HK-12
+  - S5公益优选 | 小日本儿 | JP | 167.179.95.9:443
+  - HKG-HK-10
   - S5公益优选 | 港岛茶记 | HK | 45.149.186.133:443
-  - S5公益优选 | 小日本儿 | JP | 35.78.243.103:443
   - S5公益优选 | 港岛茶记 | HK | 156.226.168.41:443
   - S5公益优选 | 印加坡县 | SG | 209.97.175.102:443
-  - 优选IP4 | HK | 02
-  - S5公益优选 | 小日本儿 | JP | 45.76.208.253:443
+  - S5公益优选 | 小日本儿 | JP | 35.78.243.103:443
   - S5公益优选 | 印加坡县 | SG | 128.1.186.182:443
+  - S5公益优选 | 小日本儿 | JP | 45.76.208.253:443
   - S5公益优选 | 小日本儿 | JP | 167.179.90.164:443
-  - 天诚优选1 | 小日本儿 | JP | 13.193.78.117:443
+  - HKG-HK-20
   - S5公益优选 | 印加坡县 | SG | 157.245.56.32:443
   - S5公益优选 | 印加坡县 | SG | 209.97.161.7:443
+  - 天诚优选1 | 小日本儿 | JP | 13.193.78.117:443
+  - 天诚优选1 | 印加坡县 | SG | 8.35.211.202:8443
+  - HKG-HK-19
   - S5公益优选 | 印加坡县 | SG | 104.64.192.116:443
   - S5公益优选 | 印加坡县 | SG | 161.118.198.6:8443
-  - HKG-HK-15
-  - HKG-HK-29
+  - 优选IP4 | HK | 02
+  - HKG-HK-12
   - 天诚优选1 | 港岛茶记 | HK | 83.229.127.224:443
   - S5公益优选 | 小日本儿 | JP | 45.192.201.140:443
   - HKG-SG
-  - HKG-HK-24
-  - HKG-HK-9
+  - HKG-HK-29
   - S5公益优选 | 小日本儿 | JP | 45.32.250.130:443
+  - HKG-HK-15
   - S5公益优选 | 港岛茶记 | HK | 68.64.178.42:443
-  - 天诚优选1 | 印加坡县 | SG | 8.35.211.144:443
-  - HKG-HK
-  - HKG-HK-8
   - 天诚优选1 | 印加坡县 | SG | 43.252.21.237:443
-  - 优选IP4 | HK | 04
+  - HKG-HK-24
   - S5公益优选 | 印加坡县 | SG | 128.1.186.117:443
-  - HKG-HK-4
-  - HKG-HK-23
   - SIN-SG
-  - HKG-HK-27
+  - 天诚优选1 | 印加坡县 | SG | 8.35.211.144:443
+  - HKG-HK-9
   - S5公益优选 | 小日本儿 | JP | 202.182.97.156:443
-  - 优选IP4 | HK | 05
-  - HKG-HK-7
+  - HKG-HK
+  - 优选IP4 | HK | 04
   - S5公益优选 | 印加坡县 | SG | 207.148.77.84:8443
-  - HKG-HK-13
+  - HKG-HK-8
+  - HKG-HK-4
   - S5公益优选 | 港岛茶记 | HK | 82.27.116.133:2096
-  - 优选IP4 | HK | 03
+  - HKG-HK-23
   - S5公益优选 | 港岛茶记 | HK | 23.156.153.40:443
+  - HKG-HK-27
+  - 优选IP4 | HK | 05
   - S5公益优选 | 港岛茶记 | HK | 45.152.65.100:443
   - SIN-SG-4
   - JP [高速 by Jz 19M]-2
+  - HKG-HK-7
   - 天诚优选1 | 印加坡县 | SG | 47.82.151.14:443
+  - HKG-HK-13
   - 天诚优选1 | 小日本儿 | JP | 175.41.232.194:443
+  - 优选IP4 | HK | 03
   - 天诚优选1 | 小日本儿 | JP | 64.110.104.244:8881
   - HKG-SG-2
   - S5公益优选 | 港岛茶记 | HK | 185.155.235.58:443
@@ -3773,138 +3773,138 @@ proxy-groups:
   - JP-172.105.241.119:1916
   - S5公益优选 | 小日本儿 | JP | 207.148.108.85:443
   - 天诚优选1 | 小日本儿 | JP | 45.192.200.222:443
-  - 天诚优选1 | 印加坡县 | SG | 8.35.211.186:443
-  - S5公益优选 | 小日本儿 | JP | 18.180.25.22:443
   - S5公益优选 | 印加坡县 | SG | 194.233.67.84:443
-  - HKG-HK-3
+  - S5公益优选 | 小日本儿 | JP | 18.180.25.22:443
   - S5公益优选 | 港岛茶记 | HK | 45.39.199.98:443
   - 天诚优选1 | 港岛茶记 | HK | 47.86.176.143:443
-  - HKG-HK-17
-  - HKG-HK-11
-  - 天诚优选1 | 小日本儿 | JP | 178.239.117.224:443
+  - 天诚优选1 | 印加坡县 | SG | 8.35.211.186:443
   - 天诚优选1 | 港岛茶记 | HK | 154.21.203.129:24370
+  - 天诚优选1 | 小日本儿 | JP | 178.239.117.224:443
   - 天诚优选1 | 港岛茶记 | HK | 103.118.199.252:443
-  - 天诚优选1 | 印加坡县 | SG | 8.35.211.233:443
   - 天诚优选1 | 小日本儿 | JP | 69.8.130.75:443
-  - 天诚优选1 | 小日本儿 | JP | 14.137.235.242:443
-  - S5公益优选 | 小日本儿 | JP | 198.13.47.32:443
+  - HKG-HK-17
   - 天诚优选1 | 港岛茶记 | HK | 45.221.115.20:443
   - 天诚优选1 | 港岛茶记 | HK | 61.15.60.54:443
+  - 天诚优选1 | 小日本儿 | JP | 14.137.235.242:443
+  - S5公益优选 | 小日本儿 | JP | 198.13.47.32:443
+  - HKG-HK-3
   - S5公益优选 | 印加坡县 | SG | 194.233.67.84:2053
   - S5公益优选 | 印加坡县 | SG | 194.87.10.77:443
   - 天诚优选1 | 小日本儿 | JP | 45.192.243.40:443
+  - HKG-HK-11
   - S5公益优选 | 印加坡县 | SG | 159.65.1.74:443
-  - HKG-HK-22
   - 天诚优选1 | 小日本儿 | JP | 154.36.154.29:443
-  - HKG-HK-2
+  - 天诚优选1 | 印加坡县 | SG | 8.35.211.233:443
   - 天诚优选1 | 港岛茶记 | HK | 43.254.164.142:8443
-  - HKG-HK-21
   - 天诚优选1 | 印加坡县 | SG | 56.10.99.188:443
-  - HKG-HK-26
   - 天诚优选1 | 港岛茶记 | HK | 45.128.220.169:443
   - S5公益优选 | 印加坡县 | SG | 128.1.186.63:443
-  - 天诚优选1 | 印加坡县 | SG | 8.35.211.199:443
   - S5公益优选 | 印加坡县 | SG | 128.1.186.180:443
-  - S5公益优选 | 小日本儿 | JP | 35.78.169.69:443
   - S5公益优选 | 港岛茶记 | HK | 149.104.24.132:443
+  - S5公益优选 | 小日本儿 | JP | 35.78.169.69:443
   - S5公益优选 | 小日本儿 | JP | 167.179.95.242:443
   - 天诚优选1 | 小日本儿 | JP | 45.32.26.243:443
-  - HKG-HK-5
+  - HKG-HK-2
+  - HKG-HK-21
   - S5公益优选 | 印加坡县 | SG | 128.1.186.62:443
-  - HKG-HK-30
-  - 天诚优选1 | 印加坡县 | SG | 8.35.211.76:8443
-  - HKG-HK-6
   - 天诚优选1 | 港岛茶记 | HK | 43.254.164.45:8443
-  - 天诚优选1 | 印加坡县 | SG | 8.35.211.71:443
+  - 天诚优选1 | 印加坡县 | SG | 8.35.211.199:443
   - S5公益优选 | 印加坡县 | SG | 128.1.186.61:443
+  - HKG-HK-22
   - S5公益优选 | 港岛茶记 | HK | 38.207.177.204:443
   - S5公益优选 | 港岛茶记 | HK | 154.16.183.151:443
   - S5公益优选 | 印加坡县 | SG | 206.189.43.21:443
-  - HKG-HK-28
   - S5公益优选 | 小日本儿 | JP | 198.13.53.115:443
+  - HKG-HK-26
   - S5公益优选 | 小日本儿 | JP | 202.182.118.182:443
-  - HKG-HK-16
   - S5公益优选 | 印加坡县 | SG | 128.1.186.60:443
+  - HKG-HK-30
+  - 天诚优选1 | 印加坡县 | SG | 8.35.211.76:8443
+  - 天诚优选1 | 印加坡县 | SG | 8.35.211.71:443
   - S5公益优选 | 小日本儿 | JP | 167.179.99.0:443
+  - HKG-HK-5
+  - HKG-HK-6
+  - S5公益优选 | 印加坡县 | SG | 159.223.88.166:443
+  - HKG-HK-16
+  - HKG-HK-28
   - HKG-HK-25
+  - S5公益优选 | 港岛茶记 | HK | 149.104.29.188:443
   - HKG-HK-14
   - HKG-HK-18
-  - S5公益优选 | 印加坡县 | SG | 159.223.88.166:443
-  - 优选IP4 | HK | 01
-  - S5公益优选 | 港岛茶记 | HK | 149.104.29.188:443
   - S5公益优选 | 印加坡县 | SG | 194.233.71.41:8443
   - S5公益优选 | 小日本儿 | JP | 207.148.99.230:443
   - 天诚优选1 | 港岛茶记 | HK | 165.99.42.86:443
+  - 优选IP4 | HK | 01
   - 优选IP4 | US | 04
-  - 天诚优选1 | 战争贩子 | US | 104.224.133.136:443
-  - 优选IP4 | US | 02
-  - Gslege优选 | us 【美国】 US | 104.16.0.7
   - S5公益优选 | 战争贩子 | US | 129.159.119.161:443
-  - Gslege优选 | us 【美国】 US | 104.18.0.1
+  - 天诚优选1 | 战争贩子 | US | 104.224.133.136:443
+  - Gslege优选 | us 【美国】 US | 104.16.0.7
+  - 优选IP4 | US | 02
   - Gslege优选 | us 【美国】 US | 104.17.0.8
   - Gslege优选 | us 【美国】 US | 104.19.0.6
-  - 天诚优选1 | 战争贩子 | US | 66.51.146.14:443
+  - Gslege优选 | us 【美国】 US | 104.18.0.1
   - SJC-US
+  - 天诚优选1 | 战争贩子 | US | 66.51.146.14:443
+  - S5公益优选 | 战争贩子 | US | 107.175.79.48:2053
+  - S5公益优选 | 战争贩子 | US | 107.189.2.206:8443
+  - US-172.66.140.100:443
   - 优选IP4 | US | 03
   - Gslege优选 | us 【美国】 US | 104.16.0.2
-  - S5公益优选 | 战争贩子 | US | 107.175.79.48:2053
   - Gslege优选 | us 【美国】 US | 104.17.0.6
-  - US-172.66.140.100:443
-  - S5公益优选 | 战争贩子 | US | 107.189.2.206:8443
-  - US-172.67.173.17:443
   - 天诚优选1 | 战争贩子 | US | 163.192.54.175:443
-  - US-172.64.66.87:443
   - S5公益优选 | 战争贩子 | US | 141.98.41.45:443
+  - US-172.67.173.17:443
+  - US-172.64.66.87:443
   - Gslege优选 | us 【美国】 US | 104.16.0.4
   - S5公益优选 | 战争贩子 | US | 143.110.234.232:443
+  - S5公益优选 | 战争贩子 | US | 108.165.189.78:443
   - Gslege优选 | us 【美国】 US | 104.16.0.9
   - 天诚优选1 | 战争贩子 | US | 144.34.141.210:443
-  - Gslege优选 | us 【美国】 US | 104.17.0.5
-  - S5公益优选 | 战争贩子 | US | 108.165.189.78:443
-  - 天诚优选1 | 战争贩子 | US | 104.194.80.135:443
   - S5公益优选 | 战争贩子 | US | 134.122.0.192:443
-  - Gslege优选 | us 【美国】 US | 104.19.0.3
   - S5公益优选 | 战争贩子 | US | 104.131.166.120:443
-  - US-172.64.147.195:443
-  - Gslege优选 | us 【美国】 US | 104.19.0.7
-  - Gslege优选 | us 【美国】 US | 104.19.0.2
+  - 天诚优选1 | 战争贩子 | US | 104.194.80.135:443
+  - Gslege优选 | us 【美国】 US | 104.17.0.5
+  - Gslege优选 | us 【美国】 US | 104.19.0.3
   - US-172.66.135.27:443
+  - US-172.64.147.195:443
+  - Gslege优选 | us 【美国】 US | 104.19.0.2
+  - S5公益优选 | 战争贩子 | US | 129.80.111.1:8443
+  - Gslege优选 | us 【美国】 US | 104.19.0.7
   - S5公益优选 | 战争贩子 | US | 108.61.217.45:8443
+  - 天诚优选1 | 战争贩子 | US | 38.207.170.84:443
   - Gslege优选 | us 【美国】 US | 104.17.0.2
   - S5公益优选 | 战争贩子 | US | 117.55.235.56:443
-  - 天诚优选1 | 战争贩子 | US | 38.207.170.84:443
-  - S5公益优选 | 战争贩子 | US | 129.80.111.1:8443
-  - Gslege优选 | us 【美国】 US | 104.16.0.1
+  - S5公益优选 | 战争贩子 | US | 107.175.209.186:443
+  - S5公益优选 | 战争贩子 | US | 117.55.227.223:443
   - Gslege优选 | us 【美国】 US | 104.19.0.4
   - Gslege优选 | us 【美国】 US | 104.16.0.3
+  - Gslege优选 | us 【美国】 US | 104.16.0.1
   - 优选IP4 | US | 01
-  - S5公益优选 | 战争贩子 | US | 107.175.209.186:443
   - Gslege优选 | us 【美国】 US | 104.16.0.5
-  - S5公益优选 | 战争贩子 | US | 117.55.227.223:443
   - 天诚优选1 | 战争贩子 | US | 131.143.251.154:443
-  - S5公益优选 | 战争贩子 | US | 136.0.39.41:443
-  - S5公益优选 | 战争贩子 | US | 141.98.41.54:443
   - S5公益优选 | 战争贩子 | US | 129.159.84.71:443
   - S5公益优选 | 战争贩子 | US | 143.198.31.221:443
-  - Gslege优选 | us 【美国】 US | 104.17.0.9
-  - S5公益优选 | 战争贩子 | US | 136.0.39.100:443
+  - S5公益优选 | 战争贩子 | US | 136.0.39.41:443
   - SJC-US-2
-  - Gslege优选 | us 【美国】 US | 104.18.0.9
+  - S5公益优选 | 战争贩子 | US | 141.98.41.54:443
+  - S5公益优选 | 战争贩子 | US | 136.0.39.100:443
   - US-172.66.131.111:443
+  - Gslege优选 | us 【美国】 US | 104.17.0.9
+  - Gslege优选 | us 【美国】 US | 104.18.0.9
   - 天诚优选1 | 战争贩子 | US | 107.173.84.153:443
   - 天诚优选1 | 战争贩子 | US | 23.172.217.162:443
   - S5公益优选 | 战争贩子 | US | 138.2.232.216:8443
-  - US-104.17.222.94:443
   - Gslege优选 | us 【美国】 US | 104.19.0.8
-  - 优选IP4 | US | 05
+  - US-104.17.222.94:443
   - S5公益优选 | 战争贩子 | US | 129.158.198.241:2053
+  - 优选IP4 | US | 05
   - S5公益优选 | 战争贩子 | US | 129.158.198.241:8443
   - ICN-KR-2
   - 洛璃优选 | 中国 CN | 43.161.228.229:443
   - S5公益优选 | 泡菜欧巴 | KR | 131.186.26.94:443
-  - 优选IP4 | DE | 04
   - 天诚优选1 | 泡菜欧巴 | KR | 193.123.253.209:443
   - 天诚优选1 | 元首复活 | DE | 2.26.114.96:443
+  - 优选IP4 | DE | 04
   - 天诚优选1 | 宝岛正妹 | TW | 69.8.139.252:443
   - 天诚优选1 | 元首复活 | DE | 83.219.249.208:443
   - S5公益优选 | 泡菜欧巴 | KR | 193.122.119.241:443
@@ -3912,45 +3912,45 @@ proxy-groups:
   - S5公益优选 | 泡菜欧巴 | KR | 168.107.36.254:443
   - S5公益优选 | 泡菜欧巴 | KR | 141.164.44.60:443
   - 天诚优选1 | 宝岛正妹 | TW | 166.0.198.39:443
-  - 天诚优选1 HK版 | 12-30 21:35 | BestCF.pages.dev
-  - S5公益优选 | 泡菜欧巴 | KR | 152.67.199.150:443
   - 天诚优选1 | 元首复活 | DE | 152.234.224.159:2087
+  - S5公益优选 | 泡菜欧巴 | KR | 152.67.199.150:443
   - KR-158.247.253.111:2087
-  - 天诚优选1 | 分享免费优选网 BestCF.pages.dev
+  - 天诚优选1 HK版 | 12-30 21:35 | BestCF.pages.dev
   - S5公益优选 | 宝岛正妹 | TW | 188.253.6.249:443
-  - 优选IP4 | DE | 03
-  - 优选IP4 | DE | 01
   - S5公益优选 | 泡菜欧巴 | KR | 158.247.253.111:8443
   - S5公益优选 | 泡菜欧巴 | KR | 141.164.44.60:2053
   - 天诚优选1 | 宝岛正妹 | TW | 213.210.5.222:443
   - 天诚优选1 | 宝岛正妹 | TW | 82.152.90.113:443
+  - 天诚优选1 | 分享免费优选网 BestCF.pages.dev
   - 洛璃优选 | 韩国 KR | 140.245.70.145:443
   - 天诚优选1 | 泡菜欧巴 | KR | 121.158.138.217:12235
   - 天诚优选1 | 元首复活 | DE | 5.61.42.102:8443
   - 天诚优选1 | 宝岛正妹 | TW | 154.40.60.126:443
+  - 优选IP4 | DE | 03
   - 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443
   - TW-43.213.47.40:443
   - S5公益优选 | 泡菜欧巴 | KR | 146.56.187.1:8443
-  - 天诚优选1 | 宝岛正妹 | TW | 85.237.207.141:443
   - 天诚优选1 | 泡菜欧巴 | KR | 123.111.169.70:2083
+  - 天诚优选1 | 宝岛正妹 | TW | 85.237.207.141:443
+  - 优选IP4 | DE | 01
   - 天诚优选1 | 泡菜欧巴 | KR | 43.108.80.72:443
   - 天诚优选1 | 宝岛正妹 | TW | 140.235.39.188:8443
   - 天诚优选1 | 泡菜欧巴 | KR | 175.203.180.125:12118
-  - 优选IP4 | DE | 05
   - 天诚优选1 | 泡菜欧巴 | KR | 167.104.165.138:8443
   - SYD-AU
   - 天诚优选1 | 泡菜欧巴 | KR | 125.135.58.230:10028
   - 天诚优选1 | 宝岛正妹 | TW | 45.207.158.129:443
-  - 优选IP4 | DE | 02
   - S5公益优选 | 宝岛正妹 | TW | 83.147.14.62:8443
-  - 天诚优选1 | 宝岛正妹 | TW | 69.8.139.116:443
+  - 优选IP4 | DE | 05
   - 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443
+  - 天诚优选1 | 宝岛正妹 | TW | 69.8.139.116:443
   - 天诚优选1 | 元首复活 | DE | 143.20.160.43:443
-  - CA-162.159.138.32:443
   - FRA-DE-5
-  - 天诚优选1 | 宝岛正妹 | TW | 151.242.188.187:443
+  - 优选IP4 | DE | 02
   - 天诚优选1 | 元首复活 | DE | 150.241.123.88:8443
+  - 天诚优选1 | 宝岛正妹 | TW | 151.242.188.187:443
   - 天诚优选1 | 泡菜欧巴 | KR | 152.70.250.254:443
+  - CA-162.159.138.32:443
   - S5公益优选 | 泡菜欧巴 | KR | 64.110.82.71:443
   - 洛璃优选 | 印度 IN | 4.240.110.47:443
   - KR-152.70.237.30:8443
@@ -3960,84 +3960,84 @@ proxy-groups:
   - 天诚优选1 | 元首复活 | DE | 31.77.193.128:443
   - S5公益优选 | 泡菜欧巴 | KR | 141.164.52.204:443
   - S5公益优选 | 宝岛正妹 | TW | 83.147.13.193:443
-  - S5公益优选 | 泡菜欧巴 | KR | 158.247.210.172:443
   - 天诚优选1 | 泡菜欧巴 | KR | 158.179.175.177:443
+  - S5公益优选 | 泡菜欧巴 | KR | 158.247.210.172:443
   - FRA-DE-2
   - 天诚优选1 | 元首复活 | DE | 185.249.152.178:443
   - S5公益优选 | 宝岛正妹 | TW | 45.207.158.194:8443
   - 洛璃优选 | 韩国 KR | 123.111.169.70:2096
-  - CA-162.159.150.115:443
   - 天诚优选1 | 元首复活 | DE | 85.192.40.107:443
   - S5公益优选 | 泡菜欧巴 | KR | 161.118.153.136:443
   - S5公益优选 | 泡菜欧巴 | KR | 168.107.36.135:443
   - S5公益优选 | 泡菜欧巴 | KR | 141.164.34.193:443
   - 天诚优选1 | 泡菜欧巴 | KR | 168.107.8.118:443
   - KR-152.69.224.226:443
+  - CA-162.159.150.115:443
   url: http://captive.apple.com/hotspot-detect.html
   interval: 120
 - name: HK-POOL
   type: url-test
   proxies:
   - HKG-HK-10
-  - HKG-HK-19
-  - HKG-HK-20
-  - HKG-HK-12
   - S5公益优选 | 港岛茶记 | HK | 45.149.186.133:443
   - S5公益优选 | 港岛茶记 | HK | 156.226.168.41:443
+  - HKG-HK-20
+  - HKG-HK-19
   - 优选IP4 | HK | 02
-  - HKG-HK-15
-  - HKG-HK-29
+  - HKG-HK-12
   - 天诚优选1 | 港岛茶记 | HK | 83.229.127.224:443
   - HKG-SG
+  - HKG-HK-29
+  - HKG-HK-15
+  - S5公益优选 | 港岛茶记 | HK | 68.64.178.42:443
   - HKG-HK-24
   - HKG-HK-9
-  - S5公益优选 | 港岛茶记 | HK | 68.64.178.42:443
   - HKG-HK
-  - HKG-HK-8
   - 优选IP4 | HK | 04
+  - HKG-HK-8
   - HKG-HK-4
+  - S5公益优选 | 港岛茶记 | HK | 82.27.116.133:2096
   - HKG-HK-23
+  - S5公益优选 | 港岛茶记 | HK | 23.156.153.40:443
   - HKG-HK-27
   - 优选IP4 | HK | 05
+  - S5公益优选 | 港岛茶记 | HK | 45.152.65.100:443
   - HKG-HK-7
   - HKG-HK-13
-  - S5公益优选 | 港岛茶记 | HK | 82.27.116.133:2096
   - 优选IP4 | HK | 03
-  - S5公益优选 | 港岛茶记 | HK | 23.156.153.40:443
-  - S5公益优选 | 港岛茶记 | HK | 45.152.65.100:443
   - HKG-SG-2
   - S5公益优选 | 港岛茶记 | HK | 185.155.235.58:443
   - S5公益优选 | 港岛茶记 | HK | 149.104.24.57:8443
-  - HKG-HK-3
   - S5公益优选 | 港岛茶记 | HK | 45.39.199.98:443
   - 天诚优选1 | 港岛茶记 | HK | 47.86.176.143:443
-  - HKG-HK-17
-  - HKG-HK-11
   - 天诚优选1 | 港岛茶记 | HK | 154.21.203.129:24370
   - 天诚优选1 | 港岛茶记 | HK | 103.118.199.252:443
+  - HKG-HK-17
   - 天诚优选1 | 港岛茶记 | HK | 45.221.115.20:443
   - 天诚优选1 | 港岛茶记 | HK | 61.15.60.54:443
-  - HKG-HK-22
-  - HKG-HK-2
+  - HKG-HK-3
+  - HKG-HK-11
   - 天诚优选1 | 港岛茶记 | HK | 43.254.164.142:8443
-  - HKG-HK-21
-  - HKG-HK-26
   - 天诚优选1 | 港岛茶记 | HK | 45.128.220.169:443
   - S5公益优选 | 港岛茶记 | HK | 149.104.24.132:443
-  - HKG-HK-5
-  - HKG-HK-30
-  - HKG-HK-6
+  - HKG-HK-2
+  - HKG-HK-21
   - 天诚优选1 | 港岛茶记 | HK | 43.254.164.45:8443
+  - HKG-HK-22
   - S5公益优选 | 港岛茶记 | HK | 38.207.177.204:443
   - S5公益优选 | 港岛茶记 | HK | 154.16.183.151:443
-  - HKG-HK-28
+  - HKG-HK-26
+  - HKG-HK-30
+  - HKG-HK-5
+  - HKG-HK-6
   - HKG-HK-16
+  - HKG-HK-28
   - HKG-HK-25
+  - S5公益优选 | 港岛茶记 | HK | 149.104.29.188:443
   - HKG-HK-14
   - HKG-HK-18
-  - 优选IP4 | HK | 01
-  - S5公益优选 | 港岛茶记 | HK | 149.104.29.188:443
   - 天诚优选1 | 港岛茶记 | HK | 165.99.42.86:443
+  - 优选IP4 | HK | 01
   url: http://captive.apple.com/hotspot-detect.html
   interval: 120
 - name: JP-POOL
@@ -4078,104 +4078,104 @@ proxy-groups:
   type: url-test
   proxies:
   - 优选IP4 | US | 04
-  - 天诚优选1 | 战争贩子 | US | 104.224.133.136:443
-  - 优选IP4 | US | 02
-  - Gslege优选 | us 【美国】 US | 104.16.0.7
   - S5公益优选 | 战争贩子 | US | 129.159.119.161:443
-  - Gslege优选 | us 【美国】 US | 104.18.0.1
+  - 天诚优选1 | 战争贩子 | US | 104.224.133.136:443
+  - Gslege优选 | us 【美国】 US | 104.16.0.7
+  - 优选IP4 | US | 02
   - Gslege优选 | us 【美国】 US | 104.17.0.8
   - Gslege优选 | us 【美国】 US | 104.19.0.6
-  - 天诚优选1 | 战争贩子 | US | 66.51.146.14:443
+  - Gslege优选 | us 【美国】 US | 104.18.0.1
   - SJC-US
+  - 天诚优选1 | 战争贩子 | US | 66.51.146.14:443
+  - S5公益优选 | 战争贩子 | US | 107.175.79.48:2053
+  - S5公益优选 | 战争贩子 | US | 107.189.2.206:8443
+  - US-172.66.140.100:443
   - 优选IP4 | US | 03
   - Gslege优选 | us 【美国】 US | 104.16.0.2
-  - S5公益优选 | 战争贩子 | US | 107.175.79.48:2053
   - Gslege优选 | us 【美国】 US | 104.17.0.6
-  - US-172.66.140.100:443
-  - S5公益优选 | 战争贩子 | US | 107.189.2.206:8443
-  - US-172.67.173.17:443
   - 天诚优选1 | 战争贩子 | US | 163.192.54.175:443
-  - US-172.64.66.87:443
   - S5公益优选 | 战争贩子 | US | 141.98.41.45:443
+  - US-172.67.173.17:443
+  - US-172.64.66.87:443
   - Gslege优选 | us 【美国】 US | 104.16.0.4
   - S5公益优选 | 战争贩子 | US | 143.110.234.232:443
+  - S5公益优选 | 战争贩子 | US | 108.165.189.78:443
   - Gslege优选 | us 【美国】 US | 104.16.0.9
   - 天诚优选1 | 战争贩子 | US | 144.34.141.210:443
-  - Gslege优选 | us 【美国】 US | 104.17.0.5
-  - S5公益优选 | 战争贩子 | US | 108.165.189.78:443
-  - 天诚优选1 | 战争贩子 | US | 104.194.80.135:443
   - S5公益优选 | 战争贩子 | US | 134.122.0.192:443
-  - Gslege优选 | us 【美国】 US | 104.19.0.3
   - S5公益优选 | 战争贩子 | US | 104.131.166.120:443
-  - US-172.64.147.195:443
-  - Gslege优选 | us 【美国】 US | 104.19.0.7
-  - Gslege优选 | us 【美国】 US | 104.19.0.2
+  - 天诚优选1 | 战争贩子 | US | 104.194.80.135:443
+  - Gslege优选 | us 【美国】 US | 104.17.0.5
+  - Gslege优选 | us 【美国】 US | 104.19.0.3
   - US-172.66.135.27:443
+  - US-172.64.147.195:443
+  - Gslege优选 | us 【美国】 US | 104.19.0.2
+  - S5公益优选 | 战争贩子 | US | 129.80.111.1:8443
+  - Gslege优选 | us 【美国】 US | 104.19.0.7
   - S5公益优选 | 战争贩子 | US | 108.61.217.45:8443
+  - 天诚优选1 | 战争贩子 | US | 38.207.170.84:443
   - Gslege优选 | us 【美国】 US | 104.17.0.2
   - S5公益优选 | 战争贩子 | US | 117.55.235.56:443
-  - 天诚优选1 | 战争贩子 | US | 38.207.170.84:443
-  - S5公益优选 | 战争贩子 | US | 129.80.111.1:8443
-  - Gslege优选 | us 【美国】 US | 104.16.0.1
+  - S5公益优选 | 战争贩子 | US | 107.175.209.186:443
+  - S5公益优选 | 战争贩子 | US | 117.55.227.223:443
   - Gslege优选 | us 【美国】 US | 104.19.0.4
   - Gslege优选 | us 【美国】 US | 104.16.0.3
+  - Gslege优选 | us 【美国】 US | 104.16.0.1
   - 优选IP4 | US | 01
-  - S5公益优选 | 战争贩子 | US | 107.175.209.186:443
   - Gslege优选 | us 【美国】 US | 104.16.0.5
-  - S5公益优选 | 战争贩子 | US | 117.55.227.223:443
   - 天诚优选1 | 战争贩子 | US | 131.143.251.154:443
-  - S5公益优选 | 战争贩子 | US | 136.0.39.41:443
-  - S5公益优选 | 战争贩子 | US | 141.98.41.54:443
   - S5公益优选 | 战争贩子 | US | 129.159.84.71:443
   - S5公益优选 | 战争贩子 | US | 143.198.31.221:443
-  - Gslege优选 | us 【美国】 US | 104.17.0.9
-  - S5公益优选 | 战争贩子 | US | 136.0.39.100:443
+  - S5公益优选 | 战争贩子 | US | 136.0.39.41:443
   - SJC-US-2
-  - Gslege优选 | us 【美国】 US | 104.18.0.9
+  - S5公益优选 | 战争贩子 | US | 141.98.41.54:443
+  - S5公益优选 | 战争贩子 | US | 136.0.39.100:443
   - US-172.66.131.111:443
+  - Gslege优选 | us 【美国】 US | 104.17.0.9
+  - Gslege优选 | us 【美国】 US | 104.18.0.9
   - 天诚优选1 | 战争贩子 | US | 107.173.84.153:443
   - 天诚优选1 | 战争贩子 | US | 23.172.217.162:443
   - S5公益优选 | 战争贩子 | US | 138.2.232.216:8443
-  - US-104.17.222.94:443
   - Gslege优选 | us 【美国】 US | 104.19.0.8
-  - 优选IP4 | US | 05
+  - US-104.17.222.94:443
   - S5公益优选 | 战争贩子 | US | 129.158.198.241:2053
+  - 优选IP4 | US | 05
   - S5公益优选 | 战争贩子 | US | 129.158.198.241:8443
   url: http://captive.apple.com/hotspot-detect.html
   interval: 120
 - name: AI-POOL
   type: url-test
   proxies:
-  - HKG-HK-22
-  - HKG-HK-26
-  - HKG-HK-9
-  - HKG-HK-28
-  - HKG-HK-6
-  - HKG-HK-5
-  - 优选IP4 | US | 02
-  - 优选IP4 | DE | 01
-  - Gslege优选 | us 【美国】 US | 104.16.0.1
-  - US-172.64.147.195:443
-  - HKG-HK-11
-  - HKG-HK-16
-  - HKG-HK-8
-  - HKG-HK-3
-  - Gslege优选 | us 【美国】 US | 104.16.0.2
-  - Gslege优选 | us 【美国】 US | 104.16.0.9
-  - 优选IP4 | US | 04
-  - 优选IP4 | US | 05
-  - Gslege优选 | us 【美国】 US | 104.19.0.7
-  - 优选IP4 | US | 01
-  - HKG-HK-19
-  - HKG-HK-25
-  - HKG-HK-12
-  - Gslege优选 | us 【美国】 US | 104.19.0.4
-  - Gslege优选 | us 【美国】 US | 104.18.0.1
-  - US-172.64.66.87:443
-  - S5公益优选 | 战争贩子 | US | 117.55.235.56:443
+  - S5公益优选 | 印加坡县 | SG | 188.166.231.184:443
+  - S5公益优选 | 小日本儿 | JP | 167.179.95.9:443
   - HKG-HK-10
-  - HKG-HK-27
-  - 优选IP4 | US | 03
+  - S5公益优选 | 港岛茶记 | HK | 45.149.186.133:443
+  - S5公益优选 | 港岛茶记 | HK | 156.226.168.41:443
+  - S5公益优选 | 印加坡县 | SG | 209.97.175.102:443
+  - S5公益优选 | 小日本儿 | JP | 35.78.243.103:443
+  - S5公益优选 | 印加坡县 | SG | 128.1.186.182:443
+  - S5公益优选 | 小日本儿 | JP | 45.76.208.253:443
+  - S5公益优选 | 小日本儿 | JP | 167.179.90.164:443
+  - HKG-HK-20
+  - S5公益优选 | 印加坡县 | SG | 157.245.56.32:443
+  - S5公益优选 | 印加坡县 | SG | 209.97.161.7:443
+  - 天诚优选1 | 小日本儿 | JP | 13.193.78.117:443
+  - 天诚优选1 | 印加坡县 | SG | 8.35.211.202:8443
+  - HKG-HK-19
+  - S5公益优选 | 印加坡县 | SG | 104.64.192.116:443
+  - S5公益优选 | 印加坡县 | SG | 161.118.198.6:8443
+  - 优选IP4 | HK | 02
+  - HKG-HK-12
+  - 天诚优选1 | 港岛茶记 | HK | 83.229.127.224:443
+  - S5公益优选 | 小日本儿 | JP | 45.192.201.140:443
+  - HKG-SG
+  - HKG-HK-29
+  - S5公益优选 | 小日本儿 | JP | 45.32.250.130:443
+  - HKG-HK-15
+  - S5公益优选 | 港岛茶记 | HK | 68.64.178.42:443
+  - 天诚优选1 | 印加坡县 | SG | 43.252.21.237:443
+  - HKG-HK-24
+  - S5公益优选 | 印加坡县 | SG | 128.1.186.117:443
   url: http://captive.apple.com/hotspot-detect.html
   interval: 120
 - name: FALLBACK
